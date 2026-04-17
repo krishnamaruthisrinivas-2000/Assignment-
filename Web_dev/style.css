@@ -1,0 +1,29 @@
+h2{
+    font-style: italic;
+    color:black;
+    text-align: center;
+}
+.about {
+    color: brown;
+    font-size: large;
+}
+.text {
+    color:black;
+}
+body {
+    background-color: pink;
+}
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.image img {
+    width: 250px;
+    height: auto;
+}
+.text1{
+     color: blue;
+
+}
